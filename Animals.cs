@@ -5,3 +5,8 @@ public abstract class Animal {
 }
 
 // Add your code here
+class Cat : Animal{
+
+   public override string Speak();
+
+}
